@@ -10,9 +10,10 @@ source through reproducible bug reports, focused fixes, and regression tests.
   formulations. I also fixed a syntax error in the short formulation.
   [Depreciation fix #112](https://github.com/OSeMOSYS/OSeMOSYS_GNU_MathProg/pull/112)
   · [Syntax fix #111](https://github.com/OSeMOSYS/OSeMOSYS_GNU_MathProg/pull/111)
-- In **HinetPy**, I made date-parsing errors show the original input and added
-  a warning when a SAC file may be stale because the channel has no data.
-  [Date-parsing errors #151](https://github.com/seisman/HinetPy/pull/151)
+- In **HinetPy**, I improved the error messages for date parsing so they
+  include the original input. I also added a warning when a channel has no
+  data and an existing SAC file may be stale.
+  [Date parsing messages #151](https://github.com/seisman/HinetPy/pull/151)
   · [Stale SAC warning #154](https://github.com/seisman/HinetPy/pull/154)
 
 ## Bug reports and proposed fixes
